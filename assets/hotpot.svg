@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="A steaming hot pot">
+  <circle cx="200" cy="200" r="186" fill="#eac8aa"/>
+  <path d="M145 130c-24-28 23-33 0-65M200 120c-24-28 23-33 0-65M255 130c-24-28 23-33 0-65" fill="none" stroke="#a74935" stroke-width="7" stroke-linecap="round"/>
+  <path d="M79 226h242l-18 65c-7 25-29 39-54 39h-98c-25 0-47-14-54-39z" fill="#812e29"/>
+  <ellipse cx="200" cy="226" rx="125" ry="46" fill="#65201d"/>
+  <ellipse cx="200" cy="221" rx="112" ry="35" fill="#e2a15d"/>
+  <path d="M124 222c18-17 30-13 37 4 10-19 27-20 39-3 12-20 30-19 39-1 13-15 28-12 38 2" fill="none" stroke="#71955c" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="171" cy="214" r="11" fill="#f7e2c8"/><circle cx="231" cy="219" r="10" fill="#f7e2c8"/>
+  <path d="M78 244H51M349 244h-28" stroke="#812e29" stroke-width="12" stroke-linecap="round"/>
+</svg>

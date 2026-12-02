@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: #302523; background: #fffaf4; font-family: Arial, sans-serif; line-height: 1.6; }
+h1, h2, h3, h4 { font-family: Georgia, serif; }
+h1 { font-size: clamp(2.7rem, 6vw, 4.5rem); line-height: 1.08; margin: 18px 0; }
+h2 { font-size: 2.4rem; margin: 8px 0 18px; }
+.header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 18px 6%; background: #6e1e1c; color: white; }
+.header a { text-decoration: none; }
+.logo { font-family: Georgia, serif; font-size: 1.4rem; font-weight: bold; }
+nav { display: flex; flex-wrap: wrap; gap: 24px; }
+nav a:hover, footer a:hover { text-decoration: underline; }
+.welcome { padding: 65px 5%; background: #f6e6d3; }
+.welcome-text { padding-top: 38px; }
+.welcome-text > p:not(.small-title) { max-width: 460px; font-size: 1.1rem; }
+.small-title { color: #a03b2c; font-size: .8rem; font-weight: bold; letter-spacing: .13em; }
+.button { display: inline-block; margin-top: 18px; padding: 12px 22px; background: #8a2923; color: white; text-decoration: none; border-radius: 4px; }
+.button:hover { background: #5e1b19; }
+.hero-image { display: block; width: 100%; max-width: 390px; margin: auto; }
+.section { padding: 72px 6%; }
+.section > p:not(.small-title) { max-width: 700px; }
+.menu-section { background: #f4e9dc; }
+.note { font-size: .9rem; color: #66524e; }
+.menu-grid { margin: 30px -8px 0; }
+.menu-card { height: 100%; background: white; padding: 22px; margin-bottom: 16px; border-top: 4px solid #a03b2c; }
+.menu-card h3 { color: #812a24; margin-top: 0; }
+.item { padding: 12px 0; border-bottom: 1px solid #eaded4; }
+.item:last-child { border-bottom: 0; }
+.item h4 { font-size: 1.05rem; margin: 0; }
+.item h4 span { float: right; }
+.item p { margin: 5px 0 0; font-size: .95rem; }
+footer { padding: 25px 6%; background: #6e1e1c; color: white; text-align: center; }
+footer a { color: white; }
+@media (max-width: 600px) { .header { justify-content: center; } nav { justify-content: center; gap: 16px; } .welcome { padding-top: 25px; } .section { padding: 48px 6%; } }
